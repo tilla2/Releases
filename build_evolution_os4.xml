@@ -1,41 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <include name="manifests/snippets/kernel-6.12.xml" />
-  
+
   <!-- device -->
   <project path="device/xiaomi/myron"
-           name="K90PM-Development/android_device_xiaomi_myron"
-           revision="evolution-cnb" />
+           name="tilla2/android_device_xiaomi_myron"
+            revision="evolution-cnb" />
 
   <project path="device/xiaomi/myron-miuicamera"
            name="K90PM-Development/android_device_xiaomi_myron-miuicamera"
-           revision="evolution-cnb" />
+            revision="evolution-cnb" />
 
   <project path="device/xiaomi/sm8850-common"
            name="K90PM-Development/android_device_xiaomi_sm8850-common"
-           revision="evolution-cnb" />
+            revision="evolution-cnb" />
 
   <project path="hardware/xiaomi"
            name="Evolution-X-Devices/hardware_xiaomi"
-           revision="cnb-q2" />
-  
+            revision="cnb-q2" />
+
   <project path="kernel/platform/kernel-6.12/vendor/xiaomi/sm8850"
            name="K90PM-Development/android_kernel_xiaomi_sm8850"
-           revision="lineage-24.2" />
-
+            revision="lineage-24.2" />
   <project path="kernel/platform/kernel-6.12/vendor/xiaomi/sm8850-devicetrees"
            name="K90PM-Development/android_kernel_xiaomi_sm8850-devicetrees"
-           revision="lineage-24.2" />
-
+            revision="lineage-24.2" />
   <project path="kernel/platform/kernel-6.12/vendor/xiaomi/sm8850-modules"
            name="K90PM-Development/android_kernel_xiaomi_sm8850-modules"
-           revision="lineage-24.2" />
+            revision="lineage-24.2" />
 
   <project path="packages/apps/ViPER4AndroidFX"
            name="Evolution-X-Devices/packages_apps_ViPER4AndroidFX"
-           revision="cnb" />
-  
+            revision="cnb" />
+
   <!--<project path="vendor/xiaomi/myron-miuicamera"
            name="K90PM-Development/android_vendor_xiaomi_myron-miuicamera"
-           revision="cnb" />-->
+            revision="cnb" />-->
 </manifest>
